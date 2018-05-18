@@ -2,6 +2,15 @@
 ***
 **INSTALL CHROME**
 
+wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add - &&
+echo 'deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main' | sudo tee /etc/apt/sources.list.d/google-chrome.list &&
+apt-get update &&
+apt-get install google-chrome-stable
+
+su user
+
+google-chrome
+
 wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add -
 
 echo 'deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main' | sudo tee /etc/apt/sources.list.d/google-chrome.list
@@ -17,7 +26,9 @@ google-chrome
 ***
 **INSTALL TELEGRAM**
 
-add-apt-repository ppa:atareao/telegram && apt update && apt install telegram
+add-apt-repository ppa:atareao/telegram &&
+apt update &&
+apt install telegram
 
 /opt/telegram/Telegram
 ***
