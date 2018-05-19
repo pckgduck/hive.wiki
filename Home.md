@@ -10,6 +10,7 @@ su user && google-chrome
 ***
 **INSTALL TELEGRAM**
 
+apt install software-properties-common &&
 add-apt-repository ppa:atareao/telegram &&
 apt update &&
 apt install telegram
