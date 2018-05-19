@@ -11,7 +11,9 @@ echo 'deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main' | sud
 apt-get update &&
 apt-get install google-chrome-stable
 
-su user && google-chrome
+su user
+
+google-chrome
 ***
 **INSTALL TELEGRAM**
 
