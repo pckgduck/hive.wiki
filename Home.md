@@ -24,3 +24,9 @@ apt install telegram
 
 /opt/telegram/Telegram
 ***
+**INSTALL VIM**
+
+apt-get install vim
+
+***
+
