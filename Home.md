@@ -1,3 +1,8 @@
+
+***
+**WRITE DISK IMAGE**
+
+dd if=hive-xxx.img of=/dev/sdb bs=10M status=progress
 ***
 **INSTALL CHROME**
 
