@@ -2,31 +2,27 @@
 ***
 **WRITE DISK IMAGE**
 
-dd if=hive-xxx.img of=/dev/sdb bs=10M status=progress
+`dd if=hive-xxx.img of=/dev/sdb bs=10M status=progress`
 ***
 **INSTALL CHROME**
 
-wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add - &&
-echo 'deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main' | sudo tee /etc/apt/sources.list.d/google-chrome.list &&
-apt-get update &&
-apt-get install google-chrome-stable
-
-su user
-
-google-chrome
+`wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add - &&`
+`echo 'deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main' | sudo tee /etc/apt/sources.list.d/google-chrome.list &&`
+`apt-get update &&`
+`apt-get install google-chrome-stable`
 ***
 **INSTALL TELEGRAM**
 
-apt install software-properties-common &&
-add-apt-repository ppa:atareao/telegram &&
-apt update &&
-apt install telegram
+`apt install software-properties-common &&`
+`add-apt-repository ppa:atareao/telegram &&`
+`apt update &&`
+`apt install telegram`
 
-/opt/telegram/Telegram
+`/opt/telegram/Telegram`
 ***
 **INSTALL VIM, GIT**
 
-apt-get install vim && apt-get install git
+`apt-get install vim && apt-get install git`
 
 ***
 
