@@ -1,9 +1,12 @@
-apt-get update
+`apt-get update`
 
-apt install pulseaudio-utils
+`apt install pulseaudio-utils`
 
-lspci | grep -i audio
+`lspci | grep -i audio`
 
-apt install alsa-utils
+`apt install alsa-utils`
 
-pulseaudio --start
+`pulseaudio --start`
+
+
+`aplay -l`
