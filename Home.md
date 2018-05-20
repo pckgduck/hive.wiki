@@ -11,10 +11,7 @@
 ***
 **INSTALL TELEGRAM**
 
-`apt install software-properties-common &&`
-`add-apt-repository ppa:atareao/telegram &&`
-`apt update &&`
-`apt install telegram`
+`apt install software-properties-common && add-apt-repository ppa:atareao/telegram && apt update && apt install telegram`
 
 `/opt/telegram/Telegram`
 ***
