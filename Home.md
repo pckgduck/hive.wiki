@@ -1,5 +1,10 @@
 
 ***
+
+**Project Hash**
+40ac2033635442917d136c044be584eab3d2abf1
+
+***
 **WRITE DISK IMAGE**
 
 `dd if=hive-xxx.img of=/dev/sdb bs=10M status=progress`
