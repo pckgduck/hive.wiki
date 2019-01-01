@@ -25,7 +25,6 @@
 
 `apt-get install vim && apt-get install git && apt-get install rxvt-unicode`
 
-xrdb ~/.Xresources
-
+xrdb -merge ~/.Xresources
 ***
 
