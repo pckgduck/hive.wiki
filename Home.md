@@ -21,9 +21,9 @@
 
 `/opt/telegram/Telegram`
 ***
-**INSTALL VIM, GIT, RXVT**
+**INSTALL VIM, GIT, URXVT**
 
-`apt-get install vim && apt-get install git && apt-get install rxvt`
+`apt-get install vim && apt-get install git && apt-get install rxvt-unicode`
 
 ***
 
